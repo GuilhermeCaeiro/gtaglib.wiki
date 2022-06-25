@@ -77,7 +77,7 @@ Parameters
 
 * max_additions ({0, int+}, default = 0): If > 0, upper limit on the number of synonyms to be added for a given tag. If = 0, all synonyms available (considering only synset names) will be added for a given tag.
 
-wordcloud_object ({WordCloud Object, None}, default= None): If = WordCloud Object, GTAGLIB will use this object to create the tag cloud images. If None, GTAGLIB will create a WordCloud object with default settings.
+* wordcloud_object ({WordCloud Object, None}, default= None): If = WordCloud Object, GTAGLIB will use this object to create the tag cloud images. If None, GTAGLIB will create a WordCloud object with default settings.
 
 Returns
 
