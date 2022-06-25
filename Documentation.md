@@ -81,7 +81,7 @@ wordcloud_object ({WordCloud Object, None}, default= None): If = WordCloud Objec
 
 Returns
 
-* A tuple (set_summary_tags{}, differential_tags{}) or a triple (abstract_tags{}, set_summary_tags{}, differential_tags{}), where differential_tags{} is used to represent a dictionary where the tags are keys and the values are the relevance scores used by WordCloud.
+* A tuple (set_summary_tags{}, [differential_tags{}]) or a triple ([abstract_tags{}], set_summary_tags{}, [differential_tags{}]), where [differential_tags{}] is used to represent a list of dictionaries, where the each dictionary refers to a document, having tags of that document as keys and relevance scores as values. Those are the dictionaries passed to WordCloud.
 
 
 ***
