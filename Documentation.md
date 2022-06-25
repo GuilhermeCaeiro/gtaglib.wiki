@@ -13,7 +13,7 @@ Parameters
 
 * to_ascii ({True, False}, default = True): if True, converts all characters to ascii characters. If false, characters are kept as they are.
 
-* stemmer ({"porter", "snowball", "wordnet", None}, default = None): performs stemmer or lemmatization on every word. "snowball" refers to the algorithm Porter2, while refers to the wordnet lemmatizer from NLTK. If None, no stemming or lemmatization is performed.
+* stemmer ({"porter", "snowball", "wordnet", None}, default = None): performs stemmer or lemmatization on every word. "snowball" refers to the algorithm Porter2, while "wordnet" refers to the wordnet lemmatizer from NLTK. If None, no stemming or lemmatization is performed.
 
 * use_tfidf ({True, False}, default = True): If True, uses a TfidfTransformer (TF-IDF model), from scikit-learn, to asses relevance. If False, a CountVectorizer (TF model) from scikit-learn is used instead.
 
@@ -50,7 +50,7 @@ Parameters
 
 Returns
 
-* A triple (abstract_tags[], set_summary_tags[], differential_tags[])
+* A triple ([abstract_tags[]], set_summary_tags[], [differential_tags[]])
 
 ***
 
